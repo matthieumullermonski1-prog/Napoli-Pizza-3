@@ -1,0 +1,118 @@
+export default function App() {
+  return (
+    <div className="min-h-screen bg-orange-50 text-gray-900 font-sans">
+
+      <header className="bg-red-700 text-white shadow-lg">
+        <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+          <h1 className="text-3xl font-bold">🍕 Bella Napoli</h1>
+
+          <nav className="space-x-6 text-lg">
+            <a href="#menu" className="hover:text-yellow-300">Menu</a>
+            <a href="#about" className="hover:text-yellow-300">À propos</a>
+            <a href="#contact" className="hover:text-yellow-300">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <section className="relative bg-[url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1400&auto=format&fit=crop')] bg-cover bg-center h-[500px] flex items-center justify-center">
+
+        <div className="absolute inset-0 bg-black/50"></div>
+
+        <div className="relative text-center text-white px-6">
+          <h2 className="text-5xl md:text-6xl font-extrabold mb-6">
+            Les meilleures pizzas artisanales
+          </h2>
+
+          <p className="text-xl mb-8 max-w-2xl mx-auto">
+            Préparées avec des ingrédients frais et une pâte maison cuite au feu de bois.
+          </p>
+
+          <a
+            href="#menu"
+            className="bg-yellow-400 hover:bg-yellow-300 text-black font-bold px-8 py-4 rounded-2xl text-lg shadow-lg transition"
+          >
+            Voir le menu
+          </a>
+        </div>
+      </section>
+
+      <section id="menu" className="max-w-6xl mx-auto py-20 px-6">
+
+        <h3 className="text-4xl font-bold text-center mb-14 text-red-700">
+          Notre Menu
+        </h3>
+
+        <div className="grid md:grid-cols-3 gap-8">
+
+          <div className="bg-white rounded-3xl shadow-xl p-8">
+            <div className="text-6xl mb-4">🍕</div>
+            <h4 className="text-2xl font-bold mb-2">Margherita</h4>
+            <p className="text-gray-600 mb-4">
+              Sauce tomate, mozzarella, basilic frais
+            </p>
+            <span className="text-red-700 text-2xl font-bold">12€</span>
+          </div>
+
+          <div className="bg-white rounded-3xl shadow-xl p-8">
+            <div className="text-6xl mb-4">🍕</div>
+            <h4 className="text-2xl font-bold mb-2">Pepperoni</h4>
+            <p className="text-gray-600 mb-4">
+              Pepperoni, mozzarella fondante
+            </p>
+            <span className="text-red-700 text-2xl font-bold">15€</span>
+          </div>
+
+          <div className="bg-white rounded-3xl shadow-xl p-8">
+            <div className="text-6xl mb-4">🍕</div>
+            <h4 className="text-2xl font-bold mb-2">4 Fromages</h4>
+            <p className="text-gray-600 mb-4">
+              Mozzarella, gorgonzola, chèvre, parmesan
+            </p>
+            <span className="text-red-700 text-2xl font-bold">16€</span>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="about" className="bg-red-700 text-white py-20 px-6">
+
+        <div className="max-w-4xl mx-auto text-center">
+
+          <h3 className="text-4xl font-bold mb-6">
+            À propos de nous
+          </h3>
+
+          <p className="text-lg leading-8">
+            Depuis plus de 20 ans, Bella Napoli prépare des pizzas authentiques.
+          </p>
+
+        </div>
+      </section>
+
+      <section id="contact" className="max-w-5xl mx-auto py-20 px-6 text-center">
+
+        <h3 className="text-4xl font-bold mb-8 text-red-700">
+          Contact
+        </h3>
+
+        <p className="text-xl mb-3">
+          📍 12 Rue de la Pizza, Paris
+        </p>
+
+        <p className="text-xl mb-3">
+          📞 01 23 45 67 89
+        </p>
+
+        <p className="text-xl mb-10">
+          📧 contact@bellanapoli.fr
+        </p>
+
+      </section>
+
+      <footer className="bg-black text-white py-6 text-center text-sm">
+        © 2026 Bella Napoli
+      </footer>
+
+    </div>
+  )
+}
